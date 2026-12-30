@@ -9,7 +9,7 @@ public static class ConfigureServices
     /// Registers a named HttpClient for MCP with base address. Consumers can add handlers externally.
     /// Example usage:
     ///   services.AddMcpHttpClient("Curator", new Uri("https://localhost:5007"));
-    ///   services.AddHttpClient("Curator").AddHttpMessageHandler<TokenHandler>(); // from your other package
+    ///   services.AddHttpClient("Curator").AddHttpMessageHandler&lt;TokenHandler&gt;(); // from your other package
     /// </summary>
     public static IServiceCollection AddMcpHttpClient(this IServiceCollection services, string name, Uri baseAddress, TimeSpan? timeout = null)
     {

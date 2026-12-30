@@ -22,7 +22,7 @@ public class McpHttpClientTimeoutTests
         Assert.AreEqual("Timeout", envelope.Problem?.Code);
     }
 
-    private class TimeoutHttpMessageHandler : HttpMessageHandler
+    private sealed class TimeoutHttpMessageHandler : HttpMessageHandler
     {
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
         {
