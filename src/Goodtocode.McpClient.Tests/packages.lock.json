@@ -4,9 +4,9 @@
     "net10.0": {
       "Goodtocode.Assertion": {
         "type": "Direct",
-        "requested": "[1.1.28, )",
-        "resolved": "1.1.28",
-        "contentHash": "lxOS7QpfCM+QFCCrIuZOA1KVf2nVNldbrsSKFbBla2fL05JfzBdS3++D4399ztOPFZysO0d2cWt1ZrLxDU9WOg=="
+        "requested": "[1.2.20, )",
+        "resolved": "1.2.20",
+        "contentHash": "STsTAPG5ynXWxva0V4TRwfbCJztY+hZDu9btKRxwA4qYZU6vwYsMp+IWHubSG5bWsORBTwubobIMDoc1mHpGHw=="
       },
       "Microsoft.CodeAnalysis.NetAnalyzers": {
         "type": "Direct",
@@ -315,9 +315,9 @@
     "net11.0": {
       "Goodtocode.Assertion": {
         "type": "Direct",
-        "requested": "[1.1.28, )",
-        "resolved": "1.1.28",
-        "contentHash": "lxOS7QpfCM+QFCCrIuZOA1KVf2nVNldbrsSKFbBla2fL05JfzBdS3++D4399ztOPFZysO0d2cWt1ZrLxDU9WOg=="
+        "requested": "[1.2.20, )",
+        "resolved": "1.2.20",
+        "contentHash": "STsTAPG5ynXWxva0V4TRwfbCJztY+hZDu9btKRxwA4qYZU6vwYsMp+IWHubSG5bWsORBTwubobIMDoc1mHpGHw=="
       },
       "Microsoft.CodeAnalysis.NetAnalyzers": {
         "type": "Direct",
@@ -562,9 +562,9 @@
     "net8.0": {
       "Goodtocode.Assertion": {
         "type": "Direct",
-        "requested": "[1.1.28, )",
-        "resolved": "1.1.28",
-        "contentHash": "lxOS7QpfCM+QFCCrIuZOA1KVf2nVNldbrsSKFbBla2fL05JfzBdS3++D4399ztOPFZysO0d2cWt1ZrLxDU9WOg=="
+        "requested": "[1.2.20, )",
+        "resolved": "1.2.20",
+        "contentHash": "STsTAPG5ynXWxva0V4TRwfbCJztY+hZDu9btKRxwA4qYZU6vwYsMp+IWHubSG5bWsORBTwubobIMDoc1mHpGHw=="
       },
       "Microsoft.CodeAnalysis.NetAnalyzers": {
         "type": "Direct",

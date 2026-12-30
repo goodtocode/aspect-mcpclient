@@ -10,7 +10,7 @@
     <TestingPlatformShowTestsFailure>true</TestingPlatformShowTestsFailure>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Goodtocode.Assertion" Version="1.1.28" />
+    <PackageReference Include="Goodtocode.Assertion" Version="1.2.20" />
     <PackageReference Include="MSTest" Version="4.1.0" />
   </ItemGroup>
   <ItemGroup>
